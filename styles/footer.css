@@ -1,0 +1,44 @@
+:root{
+    --primary-color: #19183B;
+    --second-color: #708993;
+    --tertiary-color: #A1C2BD;
+    --font-color: #E7F2EF;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    box-sizing: border-box;
+}
+
+.header{
+    padding: 2% 5% 10% ;
+    display: flex;
+    justify-content: center;
+}
+
+.header_navigation{
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.header_links{
+    text-decoration: none;
+    color: var(--second-color);
+    font-size: 23px;
+}
+
+.header_links:hover{
+    color: var(--tertiary-color);
+}
+
+
+
+
+

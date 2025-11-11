@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <title>FinTrack</title>
+</head>
+<body>
+    <header class = "footer">
+        <nav class="header_navigation">
+            <a href="*" class="header_links">Home</a>
+            <a href="*" class="header_links">Account</a>
+            <a href="*" class="header_links">Plataforma</a>
+            <a href="*" class="header_links">Gestao</a>
+        </nav>
+      </header>
+    <main class="main">
+          <p class="main_title">Boa tarde <br> <strong>Gabriel!</strong></p>
+            <h1>Saldo:</h1>
+            <p class="balance_text"></p>
+          <div class="balance">
+            <p class="general_incom">Entradas totais:</p>
+            <div class="general_income">
+              <p></p>
+            </div>
+            <label for="income"> Insira suas rendas</label> <br>
+            <input type="text" name="income_text" id="income_text_input" placeholder="Titulo">
+            <input type="number" name="income" id="income" placeholder="valor R$">
+            <input type="submit" id="addIncome" value="adicionar"><br>
+            <h1 class="title">Minhas entradas</h1>
+            <div class="income_text">
+
+            </div>
+          </div>
+          <div class="expanses">
+            <p class="general_expans">Despesas totais:</p>
+            <p class="general_expanse"></p>
+            <label for="renda"> Insira suas despesas</label> <br>
+            <input type="text" name="expanse" id="expanse_text_input" placeholder="Titulo">
+            <input type="number" name="expanse" id="expanse" placeholder="valor R$">
+            <input type="submit" id="addExpanse" value="adicionar">
+
+            <h1  class="title">Minhas despesas:</h1>
+            <div class="expanse_text">
+              
+            </div>
+          </div>          
+    </main>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

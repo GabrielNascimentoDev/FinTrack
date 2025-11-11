@@ -1,0 +1,100 @@
+:root{
+    --primary-color: #19183B;
+    --second-color: #708993;
+    --tertiary-color: #A1C2BD;
+    --font-color: #E7F2EF;
+}
+
+body{
+  background-color: var(--primary-color)
+}
+
+.main {
+  flex: 1;
+  max-width: 1000px;
+  margin: 2rem auto 6rem;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 2rem 3rem;
+}
+
+/* ====== HEADER ====== */
+.main_title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  line-height: 1.4;
+}
+
+.main_title strong {
+  color: #6c63ff;
+}
+
+
+
+/* ====== SEÇÕES ====== */
+.balance, .expanses {
+  background: #fafafa;
+  border: 1px solid #e6e6e6;
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.general {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.title {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ====== INPUTS ====== */
+input[type="number"] {
+  width: 150px;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin: 0.5rem 0;
+}
+
+input[type="text"] {
+  width: 150px;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin: 0.5rem 0;
+}
+
+input[type="submit"] {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #5a54e3;
+}
+
+.general_income{
+    color: green;
+}
+
+.general_expanse{
+    color: red;
+}
+
+.input_area{
+  display: flex;
+  margin: auto;
+}
